@@ -36,7 +36,7 @@ Will scan for discoverable Bluetooth devices, including your ELM327 Bluetooth ad
 
 `loren ipsum`
 
-Once you get the MAC address of your Bluetooth adapter, in our example ZZ:ZZ:ZZ:ZZ:ZZ:ZZ, run the following command in the terminal :
+Once you get the MAC address of your Bluetooth adapter, in our example `ZZ:ZZ:ZZ:ZZ:ZZ:ZZ`, run the following command in the terminal :
 
 `bluetoothctl pair ZZ:ZZ:ZZ:ZZ:ZZ:ZZ`
 
