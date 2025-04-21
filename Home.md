@@ -17,7 +17,7 @@ DDT4all is a DDT2000 clone to create/modify your own ECU parameters screens and 
 
 `bluetoothctl show`
 
-Will display/print in the terminal your laptop's Bluetooth controller MAC address and settings such as:
+Will display/print in the terminal your laptop Bluetooth controller's MAC address and settings such as:
 
 ```
 Controller XX:XX:XX:XX:XX:XX (public)
@@ -32,7 +32,7 @@ Pairable: yes
 
 `bluetoothctl scan on`
 
-Will scan for discoverable Bluetooth devices, including your ELM327 Bluetooth adapter, some adapters have a physical switch that needs to be pressed to make it discoverable.
+Will scan for discoverable Bluetooth devices, including your ELM327 Bluetooth adapter, some adapters have a physical switch that needs to be pressed to make it discoverable, you'll get an answer like this:
 
 `loren ipsum`
 
@@ -48,7 +48,7 @@ If you get the following answer:
 
 `Failed to connect: org.bluez.Error.NotAvailable br-connection-profile-unavailable`
 
-You need to create and map virtual devices /dev/rfcomm0 to your Bluetooth adapter, as follows:
+You need to create and map virtual device /dev/rfcomm0 to your Bluetooth adapter, as follows:
 
 `sudo rfcomm bind /dev/rfcomm0 ZZ:ZZ:ZZ:ZZ:ZZ:ZZ`
 
