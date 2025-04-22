@@ -58,11 +58,13 @@ You can start by creating and maping virtual device /dev/rfcomm0 to your Bluetoo
 
 Then you should be able to connect to your Bluetooth adapter using your laptop's graphical Bluetooth Manager/applet:
 
-![bluetoothmanager](https://github.com/user-attachments/assets/69da16fd-5cb7-439d-b6f2-652c4521ddf8)
+![bluetoothmanager_ok](https://github.com/user-attachments/assets/b88e72c8-ca12-4a83-ab77-6613e229fabe)
+
 
 By right-clicking on the adapter in the graphical Bluetooth Manager's window and choosing **Serial Port**
 
-<img src="https://github.com/user-attachments/assets/77d56eae-d55b-41b9-a497-fe398a34be15" width=100% height=25%>
+![bluetoothmanager+menu_ok](https://github.com/user-attachments/assets/9d6e6165-0ee4-4349-94bc-46483a00cbb0)
+
 
 
 
