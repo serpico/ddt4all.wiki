@@ -91,3 +91,16 @@ After [launching ddt4all](https://github.com/cedricp/ddt4all?tab=readme-ov-file#
 * Linux : Check user rights to access serial port [Ubuntu](https://askubuntu.com/questions/58119/changing-permissions-on-serial-port)
 * Windows :
 
+# Working with screens
+## Basic display settings within the User Interface
+* On the right side of the top toolbar there's 2 buttons _Agrandir_ and _Diminuer_ to respectively increase and decrease the zoom level of the _Ecran_ tab 
+
+![toptoolbar_focus_agrandir_dim](https://github.com/user-attachments/assets/55417ad6-c73f-4fc1-96d0-12cd04efe393)
+
+
+
+* To leave more space in the UI to the _Ecran_ tab while you're visualizing the parameters you can collaspse one or several windows by right-cliking on the black-dotted icon located at the left of the toolbar and unticking them.
+
+![toptoolbar_collapse_uncoll_windows](https://github.com/user-attachments/assets/4b98aecc-48c2-448c-a2aa-ba7e348a730b)
+
+## Modifying a screen
