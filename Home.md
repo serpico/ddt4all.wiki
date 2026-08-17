@@ -107,10 +107,13 @@ After [launching ddt4all](https://github.com/cedricp/ddt4all?tab=readme-ov-file#
 ### Basic screen configuration overwiew
 * The different screens available are defined in a `.json.layout` file, for every ECU there's a `.json` and his associated `.json.layout` file
 
-* On the left side, towards the bottom of the ddt4all's GUI main windows you'll find the Screen Window ( Fenêtre d'écran ) as shown below
+* On the left side, towards the bottom of the ddt4all's GUI main windows you'll find the Screen Window ( Fenêtre d'écran ), Categories are collapsed by default.
 
 <img width="392" height="601" alt="Screen_window" src="https://github.com/user-attachments/assets/4e306efa-7bff-4ead-81e4-478c79c817c3" />
 
+* When unfolded, through the black arrow heads, each Category available screens are shown
+
+<img width="401" height="597" alt="Screen_window_unfolded" src="https://github.com/user-attachments/assets/e20281cc-0ac0-44e5-8fce-8217d4ba46f8" />
 
 
 
