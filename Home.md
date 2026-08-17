@@ -115,7 +115,7 @@ After [launching ddt4all](https://github.com/cedricp/ddt4all?tab=readme-ov-file#
 
 <img width="401" height="597" alt="Screen_window_unfolded" src="https://github.com/user-attachments/assets/e20281cc-0ac0-44e5-8fce-8217d4ba46f8" />
 
-
+Inside a `.json.layout` Categories are defined a the bottom of the file, within the last 200 lines or so, out of a ~ 30 thousand line's file  "categories": {
 
 
 
