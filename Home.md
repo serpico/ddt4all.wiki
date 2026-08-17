@@ -104,3 +104,5 @@ After [launching ddt4all](https://github.com/cedricp/ddt4all?tab=readme-ov-file#
 ![toptoolbar_collapse_uncoll_windows](https://github.com/user-attachments/assets/4b98aecc-48c2-448c-a2aa-ba7e348a730b)
 
 ## Modifying a screen
+### Basic screen configuration overwiew
+* The different screens available are defined in a `.json.layout` file
