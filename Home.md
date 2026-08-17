@@ -105,4 +105,4 @@ After [launching ddt4all](https://github.com/cedricp/ddt4all?tab=readme-ov-file#
 
 ## Modifying a screen
 ### Basic screen configuration overwiew
-* The different screens available are defined in a `.json.layout` file
+* The different screens available are defined in a `.json.layout` file, for every ECU there's a `.json` and his associated `.json.layout` file
