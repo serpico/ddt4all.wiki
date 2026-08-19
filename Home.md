@@ -117,7 +117,7 @@ After [launching ddt4all](https://github.com/cedricp/ddt4all?tab=readme-ov-file#
 
 
 
-Inside a `.json.layout` Categories are defined a the bottom of the file, within the last 200 lines or so, out of a ~ 30 thousand line's file  using `"categories": {`
+Inside a `.json.layout` Categories are defined a the bottom of the file, within the last 200 lines or so ( out of a ~ 30 thousand line's file )  using `"categories": {`
 
 
 Each Screen is configured using `"presend": [],`
